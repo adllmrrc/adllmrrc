@@ -32,22 +32,31 @@ I’m Chahine Dahabi. I create digital experiences that combine visual craft, in
 ## 02 / Creative work
 
 <div align="center">
-<a href="https://github.com/adllmrrc/Chahine-s-Portfolio"><img width="32%" src="./assets/portfolio.svg" alt="Interactive Portfolio"/></a>
-<a href="https://github.com/adllmrrc/Foto"><img width="32%" src="./assets/foto.svg" alt="M-ARTY FOTO"/></a>
-<a href="https://github.com/adllmrrc/Djfloyd"><img width="32%" src="./assets/djfloyd.svg" alt="DJ Floyd"/></a>
+<a href="https://github.com/adllmrrc/Chahine-s-Portfolio"><img width="100%" src="./assets/portfolio.svg" alt="Interactive Portfolio"/></a>
+<a href="https://github.com/adllmrrc/Foto"><img width="100%" src="./assets/foto.svg" alt="M-ARTY FOTO"/></a>
+<a href="https://github.com/adllmrrc/Djfloyd"><img width="100%" src="./assets/djfloyd.svg" alt="DJ Floyd"/></a>
 </div>
 
 ## 03 / Studio toolbox
 
-| Discipline | Tools |
-| :--- | :--- |
-| Web engineering | JavaScript · TypeScript · React · Next.js · Vite |
-| Visual development | Three.js · Blender · GSAP · Framer Motion |
-| Product infrastructure | Supabase · Stripe · Node.js · Vercel |
-| Exploration | Godot · 3D interaction · AI applications |
-
 <div align="center">
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,threejs,blender,godot,supabase,vercel,git" alt="Selected technologies"/>
+
+**WEB ENGINEERING**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vite" alt="JavaScript, TypeScript, React, Next.js, Vite"/>
+
+**CREATIVE DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=threejs,blender,godot" alt="Three.js, Blender, Godot"/>
+
+GSAP · Framer Motion
+
+**PRODUCT INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,vercel,git" alt="Node.js, Supabase, Vercel, Git"/>
+
+Stripe · API integrations
+
 </div>
 
 ## 04 / Open development
