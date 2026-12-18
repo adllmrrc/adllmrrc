@@ -1,76 +1,69 @@
 <div align="center">
+<img src="./assets/hero.svg" width="100%" alt="Chahine Dahabi — Creative engineering"/>
 
-<img src="./assets/hero.svg" width="100%" alt="Chahine Dahabi — Creative engineering, developer and 3D artist"/>
+**Independent creative development · Interactive 3D · Digital products**
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/EXPLORE-PORTFOLIO-65e8ff?style=for-the-badge&logo=github&logoColor=white&labelColor=101827)](https://github.com/adllmrrc/Chahine-s-Portfolio)
-[![Projects](https://img.shields.io/badge/VIEW-PROJECTS-a78bfa?style=for-the-badge&logo=github&logoColor=white&labelColor=101827)](https://github.com/adllmrrc?tab=repositories)
+[Explore portfolio](https://github.com/adllmrrc/Chahine-s-Portfolio) · [Browse projects](https://github.com/adllmrrc?tab=repositories)
 
 </div>
 
-## 01 — Beyond the interface
+---
 
-I’m Chahine Dahabi, a developer and 3D artist exploring the space between **engineering, design and digital products**. I build interactive experiences, practical applications and creative websites — with a focus on motion, visual identity and meaningful functionality.
+## Building at the intersection of design and technology.
 
-```text
-  DESIGN       →   INTERACTION    →   ENGINEERING
-  Visual craft     Motion & 3D        Useful products
-```
+I’m Chahine Dahabi. I create digital experiences that combine visual craft, interaction and engineering — from immersive web interfaces to practical applications and AI-powered products.
 
-## 02 — Selected work
+## 01 / Featured projects
+
+<a href="https://github.com/adllmrrc/SocialPulse-Releases"><img src="./assets/feature-socialpulse.svg" width="100%" alt="SocialPulse AI — conceptual artwork"/></a>
+
+**SocialPulse AI** — Desktop content planning for social media, combining AI-generated content, calendars and export workflows. [Download the latest release →](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest)
+
+<a href="https://github.com/adllmrrc/Fitopro"><img src="./assets/feature-fitopro.svg" width="100%" alt="FitoPro — conceptual artwork"/></a>
+
+**FitoPro** — A local-first fitness tracker with workout logging, progress statistics and optional Supabase synchronization. `JavaScript` · `Supabase` · `PWA`
+
+<a href="https://github.com/adllmrrc/GeekStore"><img src="./assets/feature-geekstore.svg" width="100%" alt="GeekStore — conceptual artwork"/></a>
+
+**GeekStore** — A retro gaming storefront with product discovery, cart, wishlist and Stripe checkout. [Explore the code →](https://github.com/adllmrrc/GeekStore)
+
+<sub>Project illustrations are original concept artwork, not application screenshots.</sub>
+
+## 02 / Creative work
 
 <div align="center">
-<a href="https://github.com/adllmrrc/SocialPulse-Releases"><img width="48%" src="./assets/socialpulse.svg" alt="SocialPulse AI"/></a>
-<a href="https://github.com/adllmrrc/Fitopro"><img width="48%" src="./assets/fitopro.svg" alt="FitoPro"/></a>
-<a href="https://github.com/adllmrrc/GeekStore"><img width="48%" src="./assets/geekstore.svg" alt="GeekStore"/></a>
 <a href="https://github.com/adllmrrc/Chahine-s-Portfolio"><img width="48%" src="./assets/portfolio.svg" alt="Interactive Portfolio"/></a>
 <a href="https://github.com/adllmrrc/Foto"><img width="48%" src="./assets/foto.svg" alt="M-ARTY FOTO"/></a>
 <a href="https://github.com/adllmrrc/Djfloyd"><img width="48%" src="./assets/djfloyd.svg" alt="DJ Floyd"/></a>
 </div>
 
-## 03 — Creative toolbox
+## 03 / Studio toolbox
+
+| Discipline | Tools |
+| :--- | :--- |
+| Web engineering | JavaScript · TypeScript · React · Next.js · Vite |
+| Visual development | Three.js · Blender · GSAP · Framer Motion |
+| Product infrastructure | Supabase · Stripe · Node.js · Vercel |
+| Exploration | Godot · 3D interaction · AI applications |
 
 <div align="center">
-
-**FRONTEND & APPLICATIONS**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite" alt="HTML CSS JavaScript TypeScript React Next.js Tailwind Vite"/>
-
-**MOTION & INTERACTIVE 3D**
-
-<img src="https://skillicons.dev/icons?i=threejs,blender,godot" alt="Three.js Blender Godot"/>
-
-GSAP · Framer Motion · Spline
-
-**INFRASTRUCTURE & SERVICES**
-
-<img src="https://skillicons.dev/icons?i=git,github,vercel,supabase,nodejs" alt="Git GitHub Vercel Supabase Node.js"/>
-
-Stripe · API integrations
-
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,threejs,blender,godot,supabase,vercel,git" alt="Selected technologies"/>
 </div>
 
-## 04 — Development activity
+## 04 / Open development
 
 <div align="center">
-<a href="https://github.com/adllmrrc?tab=repositories"><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=adllmrrc&amp;bg_color=0d1117&amp;color=a5b4fc&amp;line=65e8ff&amp;point=c4b5fd&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity"/></a>
+<a href="https://github.com/adllmrrc"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adllmrrc&amp;bg_color=0d1117&amp;color=a5b4fc&amp;line=65e8ff&amp;point=c4b5fd&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity"/></a>
 </div>
 
-## 05 — What drives my work
-
-| **01 / Design** | **02 / Build** | **03 / Refine** |
-| :--- | :--- | :--- |
-| Visual clarity, identity and intentional motion. | Connect creative ideas to functional systems. | Experiment, learn and improve through iteration. |
+[Explore the full project archive →](https://github.com/adllmrrc?tab=repositories)
 
 ---
 
 <div align="center">
 
-### DESIGN. BUILD. REFINE.
+**DESIGN WITH INTENTION. BUILD WITH PURPOSE.**
 
-**Chahine Dahabi** · [@adllmrrc](https://github.com/adllmrrc)
-
-[Explore all repositories →](https://github.com/adllmrrc?tab=repositories)
+Chahine Dahabi · [@adllmrrc](https://github.com/adllmrrc)
 
 </div>
