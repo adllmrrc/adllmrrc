@@ -32,9 +32,9 @@ I’m Chahine Dahabi. I create digital experiences that combine visual craft, in
 ## 02 / Creative work
 
 <div align="center">
-<a href="https://github.com/adllmrrc/Chahine-s-Portfolio"><img width="48%" src="./assets/portfolio.svg" alt="Interactive Portfolio"/></a>
-<a href="https://github.com/adllmrrc/Foto"><img width="48%" src="./assets/foto.svg" alt="M-ARTY FOTO"/></a>
-<a href="https://github.com/adllmrrc/Djfloyd"><img width="48%" src="./assets/djfloyd.svg" alt="DJ Floyd"/></a>
+<a href="https://github.com/adllmrrc/Chahine-s-Portfolio"><img width="32%" src="./assets/portfolio.svg" alt="Interactive Portfolio"/></a>
+<a href="https://github.com/adllmrrc/Foto"><img width="32%" src="./assets/foto.svg" alt="M-ARTY FOTO"/></a>
+<a href="https://github.com/adllmrrc/Djfloyd"><img width="32%" src="./assets/djfloyd.svg" alt="DJ Floyd"/></a>
 </div>
 
 ## 03 / Studio toolbox
@@ -52,9 +52,7 @@ I’m Chahine Dahabi. I create digital experiences that combine visual craft, in
 
 ## 04 / Open development
 
-<div align="center">
-<a href="https://github.com/adllmrrc"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=adllmrrc&amp;bg_color=0d1117&amp;color=a5b4fc&amp;line=65e8ff&amp;point=c4b5fd&amp;area=true&amp;hide_border=true" alt="GitHub contribution activity"/></a>
-</div>
+GitHub contribution history and ongoing development are available directly on my [GitHub profile](https://github.com/adllmrrc#contribution-activity).
 
 [Explore the full project archive →](https://github.com/adllmrrc?tab=repositories)
 
