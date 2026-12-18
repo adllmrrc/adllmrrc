@@ -3,7 +3,7 @@
 
 **Independent creative development · Interactive 3D · Digital products**
 
-[Explore portfolio](https://github.com/adllmrrc/Chahine-s-Portfolio) · [Browse projects](https://github.com/adllmrrc?tab=repositories)
+[Explore portfolio](https://portfolio-dahabi-rj1mm7vph-chahines-projects-20b72d6d.vercel.app/) · [Browse projects](https://github.com/adllmrrc?tab=repositories)
 
 </div>
 
