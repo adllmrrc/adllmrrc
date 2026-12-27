@@ -2,80 +2,73 @@
 
 <img src="assets/brand/banner.png" width="100%" alt="Chahine Dahabi — Tech · Business · Innovation">
 
-**BTS CIEL · Création de produits numériques · IA & automatisation**
+# Chahine Dahabi
 
-[Portfolio](https://portfolio-dahabi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/chahine-dahabi-7a86431b0/) · [Tous mes dépôts](https://github.com/adllmrrc?tab=repositories) · [Contact](mailto:Chahine.daha@gmail.com)
+**Développement logiciel · Intelligence artificielle · Création de produits numériques**
+
+Étudiant en BTS CIEL | France
+
+[**Portfolio**](https://portfolio-dahabi.vercel.app/) · [**LinkedIn**](https://www.linkedin.com/in/chahine-dahabi-7a86431b0/) · [**GitHub**](https://github.com/adllmrrc?tab=repositories)
 
 </div>
 
----
+## Ce que je construis
 
-## De l'idée au produit
+Je développe des produits numériques à l'intersection de l'ingénierie, du design et de l'entrepreneuriat. Mes projets explorent les agents IA locaux, l'automatisation, les applications web et les expériences interactives. Mon objectif : transformer une idée en un produit que l'on peut réellement découvrir, utiliser et améliorer.
 
-Je suis **Chahine Dahabi**, étudiant en BTS CIEL et créateur de projets numériques. Je m'intéresse à la rencontre entre technologie, design, automatisation et entrepreneuriat.
+## Projets sélectionnés
 
-Je construis et expérimente des solutions concrètes, du développement web aux applications assistées par IA, en passant par les expériences interactives 3D.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/adllmrrc/Desk-GPT"><img src="assets/brand/desk-gpt.jpg" width="100%" alt="Illustration Desk GPT"></a>
+<h3>Desk GPT</h3>
+<p>Agent IA de bureau pour Windows, utilisant Ollama localement pour assister des tâches sur les fichiers, le code et les documents.</p>
+<p><code>Electron</code> <code>Python</code> <code>Ollama</code> <code>SQLite</code></p>
+<a href="https://github.com/adllmrrc/Desk-GPT">Code et documentation →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/adllmrrc/SocialPulse-Releases"><img src="assets/brand/socialpulse.jpg" width="100%" alt="Illustration SocialPulse AI"></a>
+<h3>SocialPulse AI</h3>
+<p>Application de planification éditoriale assistée par IA, conçue pour organiser la création de contenus et les exports.</p>
+<p><code>AI</code> <code>Desktop</code> <code>Content planning</code></p>
+<a href="https://github.com/adllmrrc/SocialPulse-Releases/releases/latest">Version Windows →</a> · <a href="https://github.com/adllmrrc/SocialPulse-Releases">Présentation</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/adllmrrc/Fitopro"><img src="assets/brand/fitopro.jpg" width="100%" alt="Illustration FitoPro"></a>
+<h3>FitoPro</h3>
+<p>Application web installable de suivi sportif : programmes, séances, progression et synchronisation optionnelle.</p>
+<p><code>JavaScript</code> <code>PWA</code> <code>Supabase</code></p>
+<a href="https://fitopro.vercel.app/">Démo →</a> · <a href="https://github.com/adllmrrc/Fitopro">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/adllmrrc/GeekStore"><img src="assets/brand/geekstore.jpg" width="100%" alt="Illustration GeekStore"></a>
+<h3>GeekStore</h3>
+<p>Projet personnel de boutique rétro : catalogue, panier, favoris et parcours de paiement Stripe.</p>
+<p><code>JavaScript</code> <code>Express</code> <code>Stripe</code></p>
+<a href="https://geek-store-olive.vercel.app/">Démo →</a> · <a href="https://github.com/adllmrrc/GeekStore">Code</a>
+</td>
+</tr>
+</table>
 
-## Mes projets personnels
+*Visuels de marque illustratifs. Les captures d'interface sont disponibles dans les documentations des projets.*
 
-### Desk GPT — Agent IA local pour Windows
+## Compétences et axes de travail
 
-<a href="https://github.com/adllmrrc/Desk-GPT"><img src="assets/brand/desk-gpt.jpg" width="100%" alt="Visuel de présentation Desk GPT"></a>
+| Développement | IA et données | Expériences interactives |
+| :--- | :--- | :--- |
+| JavaScript, TypeScript, React, Next.js | Python, Ollama, SQLite, Supabase | Three.js, WebGL, Blender |
+| Node.js, Express, HTML/CSS | Git, Linux, n8n, Docker | GSAP, Framer Motion, Spline, Rive |
 
-Application de bureau qui transforme un modèle local (Ollama) en agent autonome sur Windows : lecture et écriture de fichiers, commandes PowerShell, Git, recherche documentaire et web, avec modes manuel et auto. 100 % local, sans télémétrie.
+## Portfolio et collaborations
 
-**Technologies :** Electron · Python · Ollama · SQLite
+Mon [portfolio interactif](https://portfolio-dahabi.vercel.app/) présente mon approche de la création numérique et de la 3D. Je souhaite échanger avec des développeurs, des fondateurs et des équipes qui construisent des produits utiles, notamment autour de l'IA et de l'automatisation.
 
-[Code source](https://github.com/adllmrrc/Desk-GPT)
+**Languages / Langues :** français · anglais (professionnel) · espagnol (professionnel limité) · arabe (bilingue ou langue maternelle).
 
-### SocialPulse AI — IA & création de contenu
-
-<a href="https://github.com/adllmrrc/SocialPulse-Releases"><img src="assets/brand/socialpulse.jpg" width="100%" alt="Visuel de présentation SocialPulse AI"></a>
-
-Application de bureau qui aide à transformer une idée en calendrier éditorial et contenus pour les réseaux sociaux. Génération assistée par IA, intégration de modèles locaux et export des contenus.
-
-[Dernière version](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest) · [Dépôt public des versions](https://github.com/adllmrrc/SocialPulse-Releases) · [Page produit](https://sanschatexpert.gumroad.com/l/fjrny)
-
-### FitoPro — Fitness Tech
-
-<a href="https://github.com/adllmrrc/Fitopro"><img src="assets/brand/fitopro.jpg" width="100%" alt="Visuel de présentation FitoPro"></a>
-
-Application web installable de suivi sportif : création de programmes, suivi des séances et de la progression, mode invité et synchronisation optionnelle.
-
-**Technologies :** JavaScript · Supabase · Service Worker · CSS
-
-[Démo](https://fitopro.vercel.app/) · [Code source](https://github.com/adllmrrc/Fitopro)
-
-### GeekStore — E-commerce & jeux rétro
-
-<a href="https://github.com/adllmrrc/GeekStore"><img src="assets/brand/geekstore.jpg" width="100%" alt="Visuel de présentation GeekStore"></a>
-
-Projet personnel de boutique de jeux rétro, avec catalogue, panier, liste de favoris et intégration du paiement Stripe.
-
-**Technologies :** JavaScript · Node.js · Express · Stripe · Vercel
-
-[Démo](https://geek-store-olive.vercel.app/) · [Code source](https://github.com/adllmrrc/GeekStore)
-
-*Les illustrations de présentation sont des visuels de marque, et non des captures d'écran des applications.*
-
----
-
-## Portfolio créatif
-
-**Mon portfolio interactif** — développement frontend, 3D et projets numériques.
-
-Next.js · Three.js · GSAP · Framer Motion
-
-[Explorer le portfolio](https://portfolio-dahabi.vercel.app/) · [Dépôt](https://github.com/adllmrrc/Chahine-s-Portfolio)
-
-## Technologies explorées
-
-| Développement | IA & infrastructure | Création interactive |
-| --- | --- | --- |
-| JavaScript, TypeScript, React, Next.js | Python, Ollama, n8n, Supabase | Three.js, WebGL, Blender |
-| Node.js, Express, HTML/CSS, Tailwind | Linux, Git, Vercel, Docker, Stripe | GSAP, Framer Motion, Spline, Rive |
-
-[Voir mon activité GitHub](https://github.com/adllmrrc#contribution-activity) · [Explorer tous mes projets](https://github.com/adllmrrc?tab=repositories)
+**In English:** I'm a software and digital product builder interested in local AI agents, automation, and web experiences. Explore my selected projects above or connect with me on LinkedIn.
 
 ---
 
@@ -85,6 +78,6 @@ Next.js · Three.js · GSAP · Framer Motion
 
 **Construire. Innover. Connecter.**
 
-[LinkedIn](https://www.linkedin.com/in/chahine-dahabi-7a86431b0/) · [Portfolio](https://portfolio-dahabi.vercel.app/) · [GitHub](https://github.com/adllmrrc)
+[LinkedIn](https://www.linkedin.com/in/chahine-dahabi-7a86431b0/) · [Portfolio](https://portfolio-dahabi.vercel.app/) · [Activité GitHub](https://github.com/adllmrrc#contribution-activity)
 
 </div>
