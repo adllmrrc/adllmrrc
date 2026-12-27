@@ -18,6 +18,16 @@ Je construis et expérimente des solutions concrètes, du développement web aux
 
 ## Mes projets personnels
 
+### Desk GPT — Agent IA local pour Windows
+
+<a href="https://github.com/adllmrrc/Desk-GPT"><img src="assets/brand/desk-gpt.jpg" width="100%" alt="Visuel de présentation Desk GPT"></a>
+
+Application de bureau qui transforme un modèle local (Ollama) en agent autonome sur Windows : lecture et écriture de fichiers, commandes PowerShell, Git, recherche documentaire et web, avec modes manuel et auto. 100 % local, sans télémétrie.
+
+**Technologies :** Electron · Python · Ollama · SQLite
+
+[Code source](https://github.com/adllmrrc/Desk-GPT)
+
 ### SocialPulse AI — IA & création de contenu
 
 <a href="https://github.com/adllmrrc/SocialPulse-Releases"><img src="assets/brand/socialpulse.jpg" width="100%" alt="Visuel de présentation SocialPulse AI"></a>
