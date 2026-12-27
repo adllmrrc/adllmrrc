@@ -1,131 +1,80 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/hero.svg" width="100%" alt="Chahine Dahabi — Creative Developer, 3D Artist & Digital Product Developer"/>
+<img src="assets/brand/banner.png" width="100%" alt="Chahine Dahabi — Tech · Business · Innovation">
 
-**Independent Creative Development · Interactive 3D · Digital Products**
+**BTS CIEL · Création de produits numériques · IA & automatisation**
 
-[🌐 Live Portfolio](https://portfolio-dahabi.vercel.app/) • [📂 All Repositories](https://github.com/adllmrrc?tab=repositories) • [📬 Contact](mailto:Chahine.daha@gmail.com)
-
-</div>
-
----
-
-## Building at the intersection of design and technology.
-
-I'm **Chahine Dahabi** — a Creative Developer, 3D Artist & Digital Product Developer. I craft digital experiences that merge visual precision, interaction design, and engineering rigor — from immersive web interfaces and 3D experiences to AI-powered desktop applications and production-ready SaaS products.
-
-<details>
-<summary><strong>🎯 Currently Focused On</strong></summary>
-
-- **Creative Development**: Three.js, WebGL, GSAP, Framer Motion, Blender
-- **Product Engineering**: React, Next.js, TypeScript, Node.js, Supabase, Stripe
-- **AI & Automation**: Local LLMs (Ollama), n8n workflows, desktop agents
-- **3D & Motion**: Blender (environments, product viz), Spline, Rive
-</details>
-
----
-
-## 01 / Featured Products — Shipped & Live
-
-### 🥇 SocialPulse AI — Desktop Content Planning for Social Media
-<div align="center">
-<a href="https://github.com/adllmrrc/SocialPulse-Releases/releases/latest">
-<img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/feature-socialpulse.svg" width="100%" alt="SocialPulse AI — AI-powered content planning desktop app"/>
-</a>
-</div>
-
-**AI-powered desktop application** that transforms one business idea into a month of ready-to-post social media content. Built as a cross-platform installer with content calendars, AI generation pipelines, and export workflows.
-
-| | |
-|---|---|
-| **Stack** | Electron / Tauri · TypeScript · AI/ML · Local-first |
-| **Highlights** | Content calendars · AI copy generation · Multi-platform export · Offline-capable |
-| **Links** | [📥 Latest Release](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest) • [🛒 Product Page](https://sanschatexpert.gumroad.com/l/fjrny) • [📦 Repo](https://github.com/adllmrrc/SocialPulse-Releases) |
-
----
-
-### 🥈 FitoPro — Local-First Fitness Tracker (PWA)
-<div align="center">
-<a href="https://fitopro.vercel.app/">
-<img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/feature-fitopro.svg" width="100%" alt="FitoPro — Local-first fitness tracker with Supabase sync"/>
-</a>
-</div>
-
-**Installable, offline-first fitness tracker** with workout builder, live session timer, heart-rate monitoring, progress analytics, and optional Supabase cloud sync. PWA with service worker, install prompts, and background sync.
-
-| | |
-|---|---|
-| **Stack** | Vanilla JS · Supabase (Auth + DB + Realtime) · Service Worker · CSS Variables |
-| **Highlights** | Custom workout builder · Live timer & HR zones · Streaks & PRs · CSV import/export · Guest mode |
-| **Links** | [🌐 Live Demo](https://fitopro.vercel.app/) • [📦 Repo](https://github.com/adllmrrc/Fitopro) |
-
----
-
-### 🥉 GeekStore — Retro Gaming E-Commerce with Stripe
-<div align="center">
-<a href="https://geek-store-olive.vercel.app/">
-<img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/feature-geekstore.svg" width="100%" alt="GeekStore — Retro gaming storefront with Stripe checkout"/>
-</a>
-</div>
-
-**Production-grade retro gaming storefront** with shared frontend state (products, cart, wishlist, reviews), Stripe Checkout integration, order confirmation emails, and payment recovery flows.
-
-| | |
-|---|---|
-| **Stack** | Node.js/Express · Stripe · Nodemailer · Vanilla JS (shared state layer) · Vercel |
-| **Highlights** | Unified cart/wishlist · Stripe webhooks · Email confirmations · 30-day returns · Free shipping |
-| **Links** | [🌐 Live Demo](https://geek-store-olive.vercel.app/) • [📦 Repo](https://github.com/adllmrrc/GeekStore) |
-
----
-
-## 02 / Creative Work — Web Experiences & 3D
-
-<div align="center">
-
-| | | |
-|---|---|---|
-| **Interactive Portfolio** | **M-ARTY FOTO** | **DJ Floyd** |
-| <a href="https://portfolio-dahabi.vercel.app/"><img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/portfolio.svg" width="100%" alt="Interactive Portfolio"/></a> | <a href="https://foto-eight-virid.vercel.app/"><img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/foto.svg" width="100%" alt="M-ARTY FOTO"/></a> | <a href="https://djfloyd.vercel.app/"><img src="https://raw.githubusercontent.com/adllmrrc/adllmrrc/main/assets/djfloyd.svg" width="100%" alt="DJ Floyd"/></a> |
-| **Next.js 14 · Three.js · GSAP · Framer Motion** | **Vanilla JS · Playfair Display · Luxury Photography** | **Vanilla JS · Syne/DM Sans · Events & Booking** |
-| [🌐 Live](https://portfolio-dahabi.vercel.app/) · [📦 Repo](https://github.com/adllmrrc/Chahine-s-Portfolio) | [🌐 Live](https://foto-eight-virid.vercel.app/) · [📦 Repo](https://github.com/adllmrrc/Foto) | [🌐 Live](https://djfloyd.vercel.app/) · [📦 Repo](https://github.com/adllmrrc/Djfloyd) |
+[Portfolio](https://portfolio-dahabi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/chahine-dahabi-7a86431b0/) · [Tous mes dépôts](https://github.com/adllmrrc?tab=repositories) · [Contact](mailto:Chahine.daha@gmail.com)
 
 </div>
 
 ---
 
-## 03 / Technical Arsenal
+## De l'idée au produit
+
+Je suis **Chahine Dahabi**, étudiant en BTS CIEL et créateur de projets numériques. Je m'intéresse à la rencontre entre technologie, design, automatisation et entrepreneuriat.
+
+Je construis et expérimente des solutions concrètes, du développement web aux applications assistées par IA, en passant par les expériences interactives 3D.
+
+## Mes projets personnels
+
+### SocialPulse AI — IA & création de contenu
+
+<a href="https://github.com/adllmrrc/SocialPulse-Releases"><img src="assets/brand/socialpulse.jpg" width="100%" alt="Visuel de présentation SocialPulse AI"></a>
+
+Application de bureau qui aide à transformer une idée en calendrier éditorial et contenus pour les réseaux sociaux. Génération assistée par IA, intégration de modèles locaux et export des contenus.
+
+[Dernière version](https://github.com/adllmrrc/SocialPulse-Releases/releases/latest) · [Dépôt public des versions](https://github.com/adllmrrc/SocialPulse-Releases) · [Page produit](https://sanschatexpert.gumroad.com/l/fjrny)
+
+### FitoPro — Fitness Tech
+
+<a href="https://github.com/adllmrrc/Fitopro"><img src="assets/brand/fitopro.jpg" width="100%" alt="Visuel de présentation FitoPro"></a>
+
+Application web installable de suivi sportif : création de programmes, suivi des séances et de la progression, mode invité et synchronisation optionnelle.
+
+**Technologies :** JavaScript · Supabase · Service Worker · CSS
+
+[Démo](https://fitopro.vercel.app/) · [Code source](https://github.com/adllmrrc/Fitopro)
+
+### GeekStore — E-commerce & jeux rétro
+
+<a href="https://github.com/adllmrrc/GeekStore"><img src="assets/brand/geekstore.jpg" width="100%" alt="Visuel de présentation GeekStore"></a>
+
+Projet personnel de boutique de jeux rétro, avec catalogue, panier, liste de favoris et intégration du paiement Stripe.
+
+**Technologies :** JavaScript · Node.js · Express · Stripe · Vercel
+
+[Démo](https://geek-store-olive.vercel.app/) · [Code source](https://github.com/adllmrrc/GeekStore)
+
+*Les illustrations de présentation sont des visuels de marque, et non des captures d'écran des applications.*
+
+---
+
+## Portfolio créatif
+
+**Mon portfolio interactif** — développement frontend, 3D et projets numériques.
+
+Next.js · Three.js · GSAP · Framer Motion
+
+[Explorer le portfolio](https://portfolio-dahabi.vercel.app/) · [Dépôt](https://github.com/adllmrrc/Chahine-s-Portfolio)
+
+## Technologies explorées
+
+| Développement | IA & infrastructure | Création interactive |
+| --- | --- | --- |
+| JavaScript, TypeScript, React, Next.js | Python, Ollama, n8n, Supabase | Three.js, WebGL, Blender |
+| Node.js, Express, HTML/CSS, Tailwind | Linux, Git, Vercel, Docker, Stripe | GSAP, Framer Motion, Spline, Rive |
+
+[Voir mon activité GitHub](https://github.com/adllmrrc#contribution-activity) · [Explorer tous mes projets](https://github.com/adllmrrc?tab=repositories)
+
+---
 
 <div align="center">
 
-### 🌐 Web Engineering
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,vite,nodejs,express,html,css,tailwind,sass" alt="JavaScript, TypeScript, React, Next.js, Vite, Node.js, Express, HTML, CSS, Tailwind, Sass"/>
+<img src="assets/brand/logo.png" width="64" alt="Monogramme CD">
 
-### 🎨 Creative Development
-<img src="https://skillicons.dev/icons?i=threejs,blender,godot" alt="Three.js, Blender, Godot"/>
-GSAP • Framer Motion • Spline • Rive • WebGL
+**Construire. Innover. Connecter.**
 
-### ⚙️ Product Infrastructure
-<img src="https://skillicons.dev/icons?i=supabase,vercel,git,github,stripe,docker,nginx,postman" alt="Supabase, Vercel, Git, GitHub, Stripe, Docker, Nginx, Postman"/>
-n8n • Ollama • Python • Linux • CI/CD
-
-</div>
-
----
-
-## 04 / Open Development
-
-GitHub contribution history and ongoing development are available directly on my [GitHub profile](https://github.com/adllmrrc#contribution-activity).
-
-[Explore the full project archive →](https://github.com/adllmrrc?tab=repositories)
-
----
-
-<div align="center">
-
----
-
-**DESIGN WITH INTENTION. BUILD WITH PURPOSE.**
-
-Chahine Dahabi • [@adllmrrc](https://github.com/adllmrrc) • [Portfolio](https://portfolio-dahabi.vercel.app/) • [Email](mailto:Chahine.daha@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/chahine-dahabi-7a86431b0/) · [Portfolio](https://portfolio-dahabi.vercel.app/) · [GitHub](https://github.com/adllmrrc)
 
 </div>
